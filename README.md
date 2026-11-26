@@ -1,9 +1,25 @@
 # About me
 Computer Science student at **Universidade Federal de Uberlândia (UFU)**.
-Interested in microcontrollers, embedded software, IOT and computer vision
+Interested in microcontrollers, embedded software, IoT and computer vision.
 
-## Languages
+## Tech
+### Languages
+- C/C++
+- Python
+- Java
+- JavaScript
+- TypeScript
+### Stack
+- OpenGL
+- OpenCV
+- Qt
+- Java Swing
+- FastAPI
+- ESP-IDF
+- Arduino
+
+## Spoken Languages
 - Brazilian Portuguese - Native
 - English - Intermediate
-- German - Begginer
-- Spanish - Begginer
+- German - Beginner
+- Spanish - Beginner
